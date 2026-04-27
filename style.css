@@ -1,0 +1,263 @@
+    @font-face {
+        font-family: "font1";
+        src: url(./Assets/PixelifySans-VariableFont_wght.ttf);
+    }
+
+    @font-face {
+        font-family: "font2";
+        src: url(./Assets/BBHBartle-Regular.ttf);
+    }
+
+    @keyframes changeColor1 {
+        0% {
+            background-color: #451197;
+        }
+
+        25% {
+            background-color: #4c3374;
+        }
+
+        100% {
+            background-color: #28085c;
+        }
+    }
+
+    @keyframes changeColor2 {
+        0% {
+            background-color: #bafd10;
+        }
+
+        25% {
+            background-color: #7fac0e;
+        }
+
+        100% {
+            background-color: #445c07;
+        }
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        /* border: 1px solid red; */
+        font-family: "font2";
+        transition: 0.7s;
+    }
+
+    body {
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #010310;
+        color: #C6FF34;
+    }
+
+    main {
+        height: 90%;
+        width: 90%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 1rem;
+        background-color: rgba(128, 128, 128, 0.527);
+        backdrop-filter: blur(5px);
+    }
+
+    main>#circle1 {
+        height: 55%;
+        width: 25%;
+        border-end-end-radius: 100%;
+        border-top-left-radius: 10px;
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        background-color: #C6FF34;
+        overflow-wrap: break-word;
+        z-index: -1;
+        animation: changeColor1 10s infinite alternate-reverse;
+    }
+
+    main>#circle2 {
+        height: 55%;
+        width: 25%;
+        border-top-left-radius: 100%;
+        border-end-end-radius: 10px;
+        position: fixed;
+        bottom: 0px;
+        right: 0px;
+        background-color: #C6FF34;
+        overflow-wrap: break-word;
+        z-index: -1;
+        animation: changeColor1 10s infinite alternate-reverse;
+    }
+
+    main>#circle3 {
+        height: 55%;
+        width: 25%;
+        border-top-right-radius: 100%;
+        border-end-start-radius: 10px;
+        position: fixed;
+        bottom: 0px;
+        left: 0px;
+        background-color: #C6FF34;
+        overflow-wrap: break-word;
+        z-index: -1;
+        animation: changeColor2 10s infinite alternate-reverse;
+    }
+
+    main>#circle4 {
+        height: 55%;
+        width: 25%;
+        border-bottom-left-radius: 100%;
+        border-top-right-radius: 10px;
+        position: fixed;
+        top: 0px;
+        right: 0px;
+        background-color: #7e3bed;
+        overflow-wrap: break-word;
+        z-index: -1;
+        animation: changeColor2 10s infinite alternate-reverse;
+    }
+
+    main>section {
+        height: 80%;
+        width: 70%;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        border-radius: 1rem;
+        background-color: rgba(128, 128, 128, 0.527);
+        backdrop-filter: blur(5px);
+        gap: 10px;
+    }
+
+    main>section>div {
+        width: 30%;
+        height: 90%;
+        display: flex;
+        text-align: center;
+        flex-direction: column;
+        border-radius: 1rem;
+        gap: 3px;
+    }
+
+    main>section>div>.style-h3 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 10%;
+        font-size: 15px;
+        border-radius: 10px;
+        background-color: #7e3bed;
+        color: #C6FF34;
+    }
+
+    main>section>div>#title {
+        height: 20%;
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    main>section>div>input {
+        height: 10%;
+        outline: none;
+        border: none;
+        padding: 10px;
+        font-size: larger;
+        font-family: "font1";
+        border-radius: 10px;
+        background-color: #C6FF34;
+        color: #7e3bed;
+    }
+
+    main>section>div>textarea {
+        height: 60%;
+        padding: 10px;
+        border: none;
+        outline: none;
+        font-size: larger;
+        font-family: "font1";
+        border-radius: 10px;
+        resize: none;
+        background-color: #C6FF34;
+        color: #7e3bed;
+    }
+
+    main>section>div>button {
+        height: 10%;
+        border-radius: 10px;
+        border: none;
+        outline: none;
+        color: #C6FF34;
+        background-color: #7e3bed;
+    }
+
+    main>section>div>button:hover {
+        box-shadow: 1px 1px 10px 5px #C6FF34;
+    }
+
+    main>section>article {
+        width: 60%;
+        overflow-x: scroll;
+        height: 90%;
+        display: flex;
+        flex-direction: row;
+        padding: 10px;
+        background-color: #C6FF34;
+        color: #7e3bed;
+        border-radius: 10px;
+        gap: 10px;
+
+    }
+
+    main>section>article>div {
+        height: 100%;
+        width: 200px;
+        text-align: center;
+        background-color: #7e3bed;
+        color: #C6FF34;
+        border-radius: 10px;
+    }
+
+    main>section>article>div>.card-info {
+        font-family: "font1";
+    }
+
+    main>section>article>div>#list-btns {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    article>div>#list-btns>button {
+        height: 50px;
+        width: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 100%;
+        border: none;
+        outline: none;
+        background-color: #C6FF34;
+    }
+
+    article>div>#list-btns>button>img {
+        width: 20px;
+    }
+
+    .same-style:active {
+        scale: 0.9;
+    }
+
+    .same-style:hover {
+        cursor: pointer;
+        box-shadow: 1px 1px 10px 5px #C6FF34;
+    }
